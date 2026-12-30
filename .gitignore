@@ -1,0 +1,11 @@
+# Tweets and per-user tables contain personal data: never commit them
+data/*
+!data/README.md
+outputs/
+*.csv
+
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
