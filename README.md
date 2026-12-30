@@ -11,7 +11,7 @@ After the 6 February 2023 earthquakes, Twitter was used to share news, call for 
 
 ## Results
 
-The raw file has 28,597 rows, dated 7–18 February 2023.
+Data: [Turkey Earthquake Tweets](https://www.kaggle.com/datasets/gpreda/turkey-earthquake-tweets) by Gabriel Preda on Kaggle. The version used here has 28,597 rows, dated 7–18 February 2023.
 
 | Category | Rows matched | Rows used | Nodes | Edges | Most-mentioned public accounts (mentions) |
 |---|---:|---:|---:|---:|---|
